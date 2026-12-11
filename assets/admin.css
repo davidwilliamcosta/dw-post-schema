@@ -1,0 +1,285 @@
+/* DW Post Schema: caixa de schema no editor */
+#dwps-schema .inside {
+	margin: 0;
+	padding: 0;
+}
+
+.dwps {
+	--dwps-accent: #7c3aed;
+	--dwps-accent-soft: #f5f3ff;
+	--dwps-border: #e5e7eb;
+	--dwps-muted: #6b7280;
+	--dwps-text: #111827;
+	--dwps-bg-soft: #f8fafc;
+	--dwps-radius: 10px;
+	color: var(--dwps-text);
+	font-size: 13px;
+	padding: 16px 18px 18px;
+}
+
+.dwps [hidden] {
+	display: none !important;
+}
+
+.dwps-section + .dwps-section {
+	margin-top: 4px;
+}
+
+.dwps-muted {
+	color: var(--dwps-muted);
+	display: block;
+	font-size: 12.5px;
+	line-height: 1.5;
+	margin: 4px 0 0;
+}
+
+.dwps-title {
+	font-size: 13.5px;
+	font-weight: 600;
+	margin: 0;
+}
+
+.dwps-label {
+	display: block;
+	font-size: 12px;
+	font-weight: 500;
+	margin: 0 0 6px;
+}
+
+.dwps-sep {
+	border: 0;
+	border-top: 1px solid var(--dwps-border);
+	margin: 18px 0;
+}
+
+/* Checkbox principal */
+.dwps-check {
+	align-items: flex-start;
+	cursor: pointer;
+	display: flex;
+	gap: 14px;
+}
+
+.dwps-check input[type="checkbox"] {
+	accent-color: var(--dwps-accent);
+	height: 18px;
+	margin: 1px 0 0;
+	width: 18px;
+}
+
+.dwps-check__text strong {
+	font-size: 13.5px;
+}
+
+.dwps-sub {
+	margin: 14px 0 0 32px;
+	max-width: 400px;
+}
+
+/* Campos */
+.dwps .dwps-select,
+.dwps .dwps-input,
+.dwps .dwps-textarea {
+	background: #fff;
+	border: 1px solid var(--dwps-border);
+	border-radius: 8px;
+	box-shadow: none;
+	box-sizing: border-box;
+	color: var(--dwps-text);
+	font-family: inherit;
+	font-size: 13px;
+	line-height: 1.5;
+	max-width: 100%;
+	padding: 7px 10px;
+	width: 100%;
+}
+
+.dwps .dwps-select {
+	min-height: 36px;
+}
+
+.dwps .dwps-select:focus,
+.dwps .dwps-input:focus,
+.dwps .dwps-textarea:focus {
+	border-color: var(--dwps-accent);
+	box-shadow: 0 0 0 1px var(--dwps-accent);
+	outline: none;
+}
+
+.dwps .dwps-textarea {
+	min-height: 70px;
+	resize: vertical;
+}
+
+.dwps .dwps-code {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 12px;
+}
+
+/* Lista de perguntas */
+.dwps-faq-list {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	margin-top: 14px;
+}
+
+.dwps-empty {
+	background: var(--dwps-bg-soft);
+	border-radius: var(--dwps-radius);
+	color: var(--dwps-muted);
+	padding: 14px 12px;
+}
+
+.dwps-faq-item {
+	border: 1px solid var(--dwps-border);
+	border-radius: var(--dwps-radius);
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	padding: 10px;
+}
+
+.dwps-faq-item__head {
+	align-items: center;
+	display: flex;
+	gap: 8px;
+}
+
+.dwps-faq-item__num {
+	align-items: center;
+	background: var(--dwps-accent-soft);
+	border-radius: 999px;
+	color: var(--dwps-accent);
+	display: inline-flex;
+	flex: 0 0 24px;
+	font-size: 12px;
+	font-weight: 600;
+	height: 24px;
+	justify-content: center;
+}
+
+.dwps-faq-item__head .dwps-input {
+	flex: 1;
+	font-weight: 500;
+}
+
+.dwps-faq-item__actions {
+	display: flex;
+	gap: 2px;
+}
+
+.dwps-icon-btn {
+	background: transparent;
+	border: 0;
+	border-radius: 6px;
+	color: var(--dwps-muted);
+	cursor: pointer;
+	font-size: 15px;
+	height: 28px;
+	line-height: 1;
+	width: 28px;
+}
+
+.dwps-icon-btn:hover:not(:disabled) {
+	background: var(--dwps-bg-soft);
+	color: var(--dwps-text);
+}
+
+.dwps-icon-btn:disabled {
+	cursor: default;
+	opacity: 0.35;
+}
+
+/* Botões */
+.dwps-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 14px;
+}
+
+.dwps-btn {
+	align-items: center;
+	background: #fff;
+	border: 1px solid var(--dwps-border);
+	border-radius: 8px;
+	color: var(--dwps-text);
+	cursor: pointer;
+	display: inline-flex;
+	font-size: 13px;
+	gap: 6px;
+	padding: 8px 14px;
+}
+
+.dwps-btn:hover {
+	background: var(--dwps-bg-soft);
+}
+
+.dwps-btn--primary {
+	border-color: #ddd6fe;
+	color: var(--dwps-accent);
+	font-weight: 600;
+}
+
+.dwps-btn--primary:hover {
+	background: var(--dwps-accent-soft);
+}
+
+.dwps-btn .dashicons {
+	font-size: 16px;
+	height: 16px;
+	width: 16px;
+}
+
+.dwps-btn:focus-visible,
+.dwps-icon-btn:focus-visible {
+	box-shadow: 0 0 0 2px var(--dwps-accent);
+	outline: none;
+}
+
+/* Painel de colar e mensagens */
+.dwps-paste {
+	background: var(--dwps-bg-soft);
+	border-radius: var(--dwps-radius);
+	margin-top: 12px;
+	padding: 12px;
+}
+
+.dwps-msg {
+	border-radius: 8px;
+	font-size: 12.5px;
+	margin-top: 10px;
+	padding: 8px 10px;
+}
+
+.dwps-msg--ok {
+	background: #ecfdf5;
+	color: #065f46;
+}
+
+.dwps-msg--warn {
+	background: #fffbeb;
+	color: #92400e;
+}
+
+.dwps-msg--error {
+	background: #fef2f2;
+	color: #991b1b;
+}
+
+/* Schema adicional */
+.dwps-more {
+	border-top: 1px solid var(--dwps-border);
+	margin-top: 18px;
+	padding-top: 14px;
+}
+
+.dwps-more summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+
+.dwps-more .dwps-textarea {
+	margin-top: 10px;
+}
